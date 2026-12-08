@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Last Light League — Harbor Sparks vs Moss Vale</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="pitch" width="1280" height="720"></canvas>
+  <div id="scoreboard">
+    <span class="team home">HARBOR SPARKS</span>
+    <span id="score">0 - 0</span>
+    <span class="team away">MOSS VALE</span>
+    <span id="clock">00:00</span>
+  </div>
+  <div id="linkbar" title="LINK chain: 3 passes in a row">
+    <span id="linklabel">LINK</span>
+    <span id="linkpips"><i></i><i></i><i></i></span>
+    <span id="linkstate">build it with 3 passes</span>
+  </div>
+  <div id="stamina">
+    <span id="stamlabel">STAMINA</span>
+    <div id="stambar"><div id="stamfill"></div></div>
+    <span id="playerlabel">YOU: #9</span>
+  </div>
+  <div id="hint">WASD move &nbsp;·&nbsp; Q switch player &nbsp;·&nbsp; Left click pass (hold = through ball) &nbsp;·&nbsp; Right click hold &amp; release to shoot &nbsp;·&nbsp; Shift sprint</div>
+  <div id="banner" class="hidden"></div>
+  <div id="fulltime" class="hidden">
+    <h1>FULL TIME</h1>
+    <p id="ftscore">Harbor Sparks 0 — 0 Moss Vale</p>
+    <p id="ftnote"></p>
+    <p class="restart">Press <b>R</b> to play again</p>
+  </div>
+  <div id="kickoff" class="hidden"><span id="kickofftext">KICK-OFF</span></div>
+</div>
+<script src="js/input.js"></script>
+<script src="js/pitch.js"></script>
+<script src="js/crowd.js"></script>
+<script src="js/players.js"></script>
+<script src="js/ball.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/match.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
